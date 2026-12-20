@@ -4,164 +4,204 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Berke Utku</title>
-<meta name="description" content="Berke Utku: Eventra, HEREBEE ve Yemekvar'ı geliştiren YBS öğrencisi.">
+<meta name="description" content="Berke Utku: gündelik anlar için ürünler yapıyorum. Eventra, HEREBEE ve Yemekvar.">
 <meta property="og:title" content="Berke Utku">
-<meta property="og:description" content="Eventra, HEREBEE ve Yemekvar'ı geliştiriyorum.">
-<meta property="og:image" content="/img/eventra.jpg">
-<meta name="theme-color" content="#1C2731">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 40'%3E%3Crect width='32' height='40' rx='4' fill='%2326333E'/%3E%3Crect y='19.5' width='32' height='1' fill='%23141C23'/%3E%3Ctext x='16' y='31' text-anchor='middle' font-family='Arial' font-weight='700' font-size='28' fill='%23F4C430'%3EB%3C/text%3E%3C/svg%3E">
+<meta property="og:description" content="Derse giderken, yemek ayarlarken, konserden dönerken: gündelik anlar için ürünler yapıyorum.">
+<meta property="og:image" content="/img/eventra-home.webp">
+<meta name="theme-color" content="#EFEAE0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2315130F'/%3E%3Ctext x='16' y='24' text-anchor='middle' font-family='Georgia' font-style='italic' font-size='24' fill='%23EFEAE0'%3EB%3C/text%3E%3Crect x='22' y='22' width='4' height='4' fill='%23C4470B'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600&family=Space+Grotesk:wght@500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-<div class="scrollbar" id="scrollbar"></div>
+<div class="grid-lines" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+<div class="cursor" id="cursor" aria-hidden="true"><span class="ring" id="cursorLabel">Aç</span><span class="dot"></span></div>
 
-<header class="top" id="top">
-  <div class="wrap">
-    <a class="mark" href="#">BERKE UTKU</a>
-    <nav aria-label="Sayfa içi">
-      <a href="#projeler">Projeler</a>
-      <a href="#is-birlikleri">İş birlikleri</a>
-      <a href="#iletisim">İletişim</a>
-    </nav>
-  </div>
+<header class="top">
+  <a class="mark" href="#top">Berke Utku</a>
+  <span class="now" id="now">Tarsus</span>
+  <nav aria-label="Bölümler">
+    <a href="#isler">İşler</a>
+    <a href="#is-birlikleri">İş birlikleri</a>
+    <a href="#iletisim">İletişim</a>
+  </nav>
 </header>
 
-<main>
+<main id="top">
   <!-- HERO -->
-  <div class="wrap hero" id="hero">
-    <div class="board" id="board" role="button" tabindex="0" aria-label="Panoyu yeniden çevir">
-      <div class="board-meta"><span>TARSUS → DÜNYA</span><span class="live">● AKTİF</span></div>
-      <div class="row" id="r1" aria-hidden="true"></div>
-      <div class="row small" id="r2" aria-hidden="true"></div>
-    </div>
-    <p class="hint">Panoya dokun, yeniden dönsün.</p>
-
-    <div class="intro">
-      <h1><span class="ln"><span>Fikirleri yola çıkarıp</span></span><span class="ln"><span>gerçek ürünlere</span></span><span class="ln"><span>dönüştürüyorum.</span></span></h1>
-      <div class="intro-text">
-        <p>Etkinlik dönüşü yolculuk paylaşımından ders devamsızlığına, catering eşleştirmesinden kampüs topluluklarına kadar, insanların gerçekten kullandığı web uygulamaları geliştiriyorum.</p>
-        <p class="where">Yönetim Bilişim Sistemleri, Tarsus Üniversitesi</p>
-      </div>
-    </div>
-    <div class="scroll-cue"><i></i>Aşağı kaydır, yolculuk başlasın</div>
-  </div>
-
-  <!-- PROJECTS -->
-  <section class="ride" id="projeler" aria-label="Projeler">
-    <div class="ride-head">
-      <div class="wrap">
-        <span class="ride-title">Kalkışlar</span>
-        <div class="mini-board" id="mini" aria-hidden="true"></div>
-      </div>
+  <section class="hero">
+    <div class="hero-meta">
+      <span class="label"><span class="n">(00)</span> Berke Utku</span>
+      <span class="label">Tarsus Üniversitesi, YBS</span>
+      <span class="label">Tarsus, TR / 36.92° K, 34.89° D</span>
     </div>
 
-    <div class="track" id="track">
-      <article class="panel" data-bg="#F1EEFF" data-fg="#14212B" data-board="EVENTRA" style="--accent:#6C4DFF;--chip:#E2DBFF">
-        <div class="wrap">
-          <div class="copy">
-            <h2 class="p-name">Eventra</h2>
-            <p class="p-slogan">Your Event. Your Route.</p>
-            <p class="p-desc">Konser, maç ya da tiyatro çıkışı herkes aynı yöne gidiyor ama herkes ayrı araçta. Eventra aynı etkinliğe katılanları sürücü ve yolcu olarak eşleştiriyor; buluşma noktası, rota özeti ve bildirimlerle yolculuğu baştan sona yönetiyor.</p>
-            <ul class="facts"><li>Next.js + TypeScript</li><li>Tailwind</li><li>PostgreSQL (Neon)</li><li>Drizzle ORM</li><li>PWA + web push</li></ul>
-            <div class="links">
-              <a class="btn" href="https://eventra-one-azure.vercel.app" target="_blank" rel="noopener">Eventra'yı aç</a>
-              <a class="btn ghost" href="https://github.com/berkeutku/eventra" target="_blank" rel="noopener">GitHub</a>
+    <h1 class="name" aria-label="Berke Utku">
+      <span class="row"><span class="w" aria-hidden="true">Berke</span></span>
+      <span class="row">
+        <span class="portrait" data-cursor="Merhaba">
+          <img src="/img/berke-duo.webp" alt="Berke Utku" width="480" height="600">
+          <img class="color" src="/img/berke-color.webp" alt="" width="480" height="600">
+        </span>
+        <span class="w" aria-hidden="true">Utku.</span>
+      </span>
+    </h1>
+
+    <div class="hero-foot">
+      <div class="roles"><span>Eventra'nın kurucusu</span><span>3 ürün, 2 yayında</span></div>
+      <a class="scroll-ind" href="#hakkinda"><span class="track-line"></span>Kaydır</a>
+    </div>
+  </section>
+
+  <!-- STATEMENT -->
+  <section class="statement" id="hakkinda">
+    <span class="label"><span class="n">(01)</span> Hakkımda</span>
+    <p class="kinetic">Gündelik anlar için ürünler yapıyorum: <b>derse giderken</b>, <b>yemek ayarlarken</b>, <b>konserden dönerken</b>. Tarsus Üniversitesi'nde Yönetim Bilişim Sistemleri okuyorum ve fikirlerimi gerçek kullanıcıya ulaşan web uygulamalarına dönüştürüyorum.</p>
+  </section>
+
+  <!-- WORK -->
+  <section class="work" id="isler">
+    <div class="s-head">
+      <span class="label"><span class="n">(02)</span> İşler</span>
+      <h2>Seçili işler</h2>
+      <p class="aside">Her ürün kendi odasında. Aşağı kaydırdıkça sergi yana doğru akar.</p>
+    </div>
+
+    <div class="pin" id="pin">
+      <div class="rail" id="rail">
+
+        <article class="panel p-intro" data-name="Giriş">
+          <span class="idx">Sergi</span>
+          <p class="big">3 ürün,<br><i>2 yayında.</i></p>
+          <span class="note">Eventra, HEREBEE, Yemekvar</span>
+        </article>
+
+        <!-- 01 EVENTRA -->
+        <article class="panel p-eventra" data-name="Eventra">
+          <span class="idx"><b>01</b> / 03</span>
+          <div class="meta">
+            <p class="slogan">Your Event. Your Route.</p>
+            <p class="desc">Konser, maç ya da tiyatro çıkışında herkes aynı yöne gidiyor ama herkes ayrı araçta. Eventra aynı etkinliğe katılanları sürücü ve yolcu olarak eşleştiriyor; buluşma noktası, rota özeti ve bildirimlerle yolculuğu baştan sona yönetiyor.</p>
+            <dl>
+              <dt>Durum</dt><dd>Yayında</dd>
+              <dt>Yapı</dt><dd>Next.js + TypeScript, PostgreSQL (Neon), Drizzle ORM, PWA + web push</dd>
+              <dt>Partner</dt><dd>biletimGO, bilet.com</dd>
+            </dl>
+            <div class="acts">
+              <a class="ulink" href="https://eventra-one-azure.vercel.app" target="_blank" rel="noopener">Siteyi aç</a>
+              <a class="ulink" href="https://github.com/berkeutku/eventra" target="_blank" rel="noopener">GitHub</a>
             </div>
           </div>
-          <div class="stage">
-            <span class="big-no" aria-hidden="true">01</span>
-            <span class="blob"></span>
-            <div class="phone"><div class="screen"><img src="/img/eventra.jpg" alt="Eventra ana sayfası telefonda" loading="lazy"></div></div>
+          <a class="shot a reveal" href="https://eventra-one-azure.vercel.app" target="_blank" rel="noopener" data-cursor="Aç">
+            <img src="/img/eventra-home.webp" alt="Eventra ana sayfası" width="1250" height="800">
+          </a>
+          <a class="shot b reveal" href="https://eventra-one-azure.vercel.app/events" target="_blank" rel="noopener" data-cursor="Aç">
+            <img src="/img/eventra-events.webp" alt="Eventra etkinlik listesi" width="1262" height="800" loading="lazy">
+          </a>
+          <span class="b-cap">Etkinlik listesi, biletimGO verisiyle</span>
+          <div class="partners-mini">
+            <span class="label">İş birlikleri</span>
+            <img src="/img/biletimgo.png" alt="biletimGO" width="320" height="68">
+            <img src="/img/biletcom.png" alt="bilet.com" width="336" height="96">
           </div>
-        </div>
-      </article>
+          <h3 class="title" aria-label="Eventra">Eventra</h3>
+        </article>
 
-      <article class="panel" data-bg="#4527B0" data-fg="#FFFFFF" data-board="HEREBEE" style="--fg:#fff;--accent:#FFC943;--on-accent:#211D2B;--chip:rgba(255,255,255,.14)">
-        <div class="wrap">
-          <div class="copy">
-            <h2 class="p-name">HEREBEE</h2>
-            <p class="p-slogan">Show Up. Bee Awesome.</p>
-            <p class="p-desc">Ders programını bir kez yüklüyorsun, ders saatinde tek soru geliyor: “Derse gittin mi?” Cevabın her dersin devamsızlığını ve kalan hakkını otomatik tutuyor. Aynı üniversitedeki öğrencilerin yazıştığı Kampüs akışı da içinde.</p>
-            <ul class="facts"><li>Web + PWA</li><li>Supabase</li><li>Bildirimler</li><li>Kampüs akışı</li></ul>
-            <div class="links">
-              <a class="btn" href="https://herebee.vercel.app" target="_blank" rel="noopener">HEREBEE'yi aç</a>
-              <a class="btn ghost" href="https://github.com/berkeutku/herebee" target="_blank" rel="noopener">GitHub</a>
+        <!-- 02 HEREBEE -->
+        <article class="panel p-herebee" data-name="HEREBEE">
+          <span class="idx"><b>02</b> / 03</span>
+          <h3 class="vtitle">HEREBEE</h3>
+          <a class="shot a reveal" href="https://herebee.vercel.app" target="_blank" rel="noopener" data-cursor="Aç">
+            <img src="/img/herebee-home.webp" alt="HEREBEE ana sayfası" width="1262" height="800" loading="lazy">
+          </a>
+          <img class="notif" src="/img/herebee-notif.webp" alt="HEREBEE bildirimi: Bee, ders başladı. Peki sen?" width="339" height="147" loading="lazy">
+          <div class="meta">
+            <p class="slogan">Show Up. Bee Awesome.</p>
+            <p class="desc">Ders programını bir kez yüklüyorsun, ders saatinde telefonuna tek soru geliyor: “Derse gittin mi?” Verdiğin cevap her dersin devamsızlığını ve kalan hakkını otomatik tutuyor. Aynı üniversitedeki öğrencilerin yazıştığı Kampüs akışı da içinde.</p>
+            <dl>
+              <dt>Durum</dt><dd>Yayında</dd>
+              <dt>Yapı</dt><dd>Web + PWA, Supabase, ders bildirimleri, Kampüs akışı</dd>
+            </dl>
+            <div class="acts">
+              <a class="ulink" href="https://herebee.vercel.app" target="_blank" rel="noopener">Siteyi aç</a>
+              <a class="ulink" href="https://github.com/berkeutku/herebee" target="_blank" rel="noopener">GitHub</a>
             </div>
           </div>
-          <div class="stage">
-            <span class="big-no" aria-hidden="true">02</span>
-            <span class="blob"></span>
-            <div class="phone"><div class="screen"><img src="/img/herebee.jpg" alt="HEREBEE ana sayfası telefonda" loading="lazy"></div></div>
-          </div>
-        </div>
-      </article>
+        </article>
 
-      <article class="panel" data-bg="#FFE6D6" data-fg="#2B1A12" data-board="YEMEKVAR" style="--fg:#2B1A12;--accent:#E4572E;--chip:#FFD2BA">
-        <div class="wrap">
-          <div class="copy">
-            <h2 class="p-name">Yemekvar</h2>
-            <p class="p-slogan">Masa kurulsun, gerisi bizde.</p>
-            <p class="p-desc">Düğün, toplantı ya da şirket etkinliği için catering arayanlarla hizmet veren firmaları bir araya getiren eşleştirme platformu. Şu an geliştirme aşamasında; yayına çıktığında burada olacak.</p>
-            <ul class="facts"><li>Python</li><li>Django</li><li>Geliştiriliyor</li></ul>
+        <!-- 03 YEMEKVAR -->
+        <article class="panel p-yemekvar" data-name="Yemekvar">
+          <span class="idx"><b>03</b> / 03</span>
+          <h3 class="outline" aria-label="Yemekvar"><span aria-hidden="true">Yemekvar</span><span class="fill" aria-hidden="true">Yemekvar</span></h3>
+          <div class="meta">
+            <p class="slogan">Masa kurulsun, gerisi bizde.</p>
+            <p class="desc">Düğün, toplantı ya da şirket etkinliği için catering arayanlarla hizmet veren firmaları buluşturan eşleştirme platformu. Şu an geliştiriliyor; yayına çıktığında burada olacak.</p>
+            <dl>
+              <dt>Durum</dt><dd>Geliştiriliyor</dd>
+              <dt>Yapı</dt><dd>Python, Django</dd>
+            </dl>
           </div>
-          <div class="stage">
-            <span class="big-no" aria-hidden="true">03</span>
-            <span class="blob"></span>
-            <div class="phone"><div class="screen soon">
-              <div class="row" id="soon" aria-hidden="true"></div>
-              <p>Mutfakta hazırlanıyor</p>
-            </div></div>
-          </div>
-        </div>
-      </article>
+          <span class="steps-head">Nasıl çalışacak</span>
+          <ol class="steps">
+            <li><span>01</span>Etkinliğini anlat: kaç kişi, ne zaman, nerede</li>
+            <li><span>02</span>Uygun catering firmalarından teklif al</li>
+            <li><span>03</span>Menüleri ve fiyatları karşılaştır, birini seç</li>
+          </ol>
+          <p class="status">Mutfakta</p>
+        </article>
+      </div>
+
+      <div class="hud" aria-hidden="true">
+        <span class="count" id="hudName">Sergi</span>
+        <span class="bar"><i id="hudBar"></i></span>
+        <span id="hudNo">00 / 03</span>
+      </div>
     </div>
-    <div class="progress"><span id="prog"></span></div>
   </section>
 
   <!-- PARTNERS -->
   <section class="partners" id="is-birlikleri">
-    <div class="wrap">
+    <div class="s-head">
+      <span class="label"><span class="n">(03)</span> İş birlikleri</span>
       <h2>Yol arkadaşları</h2>
-      <p class="lead">Eventra'yı tek başına değil, Türkiye'nin bilet platformlarıyla birlikte büyütüyorum. Gerçek etkinlikler, partner API'leri üzerinden doğrudan Eventra'ya akıyor.</p>
-
-      <div class="net" id="net">
-        <svg class="wires" id="wires" aria-hidden="true"><path id="w1"/><path id="w2"/></svg>
-        <div class="ticket" style="--tc:#F05A0C">
-          <div class="main">
-            <img class="logo" src="/img/biletimgo.png" alt="biletimGO">
-            <h3>Partner API entegrasyonu</h3>
-            <p>biletimGO'daki konser, tiyatro, stand-up ve festival etkinlikleri Eventra'da listeleniyor; bilet linkleri doğrudan biletimGO'ya gidiyor.</p>
-          </div>
-          <div class="stub"><span>PARTNER</span></div>
-        </div>
-        <div class="hub" id="hub">Eventra<small>ortak yolculuk</small></div>
-        <div class="ticket" style="--tc:#E87722">
-          <div class="main">
-            <img class="logo" src="/img/biletcom.png" alt="bilet.com">
-            <h3>Etkinlik API iş birliği</h3>
-            <p>bilet.com'un etkinlik ve aktivite verisi API üzerinden Eventra'ya bağlanıyor.</p>
-          </div>
-          <div class="stub"><span>PARTNER</span></div>
-        </div>
+      <p class="aside">Eventra'yı Türkiye'nin bilet platformlarıyla birlikte büyütüyorum. Gerçek etkinlikler, partner API'leri üzerinden doğrudan Eventra'ya geliyor.</p>
+    </div>
+    <div class="ptable">
+      <div class="prow">
+        <span class="no">A</span>
+        <span class="logo"><img src="/img/biletimgo.png" alt="biletimGO" width="320" height="68" loading="lazy"></span>
+        <h3>Partner API entegrasyonu</h3>
+        <p>biletimGO'daki konser, tiyatro, stand-up ve festival etkinlikleri Eventra'da listeleniyor; bilet linkleri doğrudan biletimGO'ya gidiyor.</p>
+        <span class="tag">Partner</span>
+      </div>
+      <div class="prow">
+        <span class="no">B</span>
+        <span class="logo"><img src="/img/biletcom.png" alt="bilet.com" width="336" height="96" loading="lazy"></span>
+        <h3>Etkinlik API iş birliği</h3>
+        <p>bilet.com'un etkinlik ve aktivite verisi API üzerinden Eventra'ya bağlanıyor.</p>
+        <span class="tag">Partner</span>
       </div>
     </div>
-    <div class="marquee" aria-hidden="true"><div id="mq"></div></div>
   </section>
 
   <!-- CONTACT -->
   <section class="contact" id="iletisim">
-    <div class="wrap">
-      <h2>Kapılar</h2>
-      <p class="lead">İş birliği, staj ya da bir fikir için bana buradan ulaşabilirsin.</p>
-      <div class="gates" id="gates"></div>
+    <div class="lead">
+      <span class="label"><span class="n">(04)</span> İletişim</span>
+      <p>Bir fikrin, iş birliği teklifin ya da staj imkânın varsa yaz.</p>
     </div>
+    <a class="mail" id="mail" href="#" data-cursor="Yaz"></a>
+    <div class="socials" id="socials"></div>
   </section>
 </main>
 
-<footer><div class="wrap"><span>© <span id="yr">2026</span> Berke Utku</span><span>Tarsus’tan yayında.</span></div></footer>
+<footer>
+  <span>© <span id="yr">2026</span> Berke Utku</span>
+  <span>Tarsus, Türkiye</span>
+  <a class="ulink" href="#top">Başa dön</a>
+</footer>
 
 <script src="/js/gsap.min.js"></script>
 <script src="/js/ScrollTrigger.min.js"></script>

@@ -4,150 +4,34 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Berke Utku</title>
-<meta name="description" content="Berke Utku — Eventra, HEREBEE ve Yemekvar'ı geliştiren YBS öğrencisi.">
+<meta name="description" content="Berke Utku: Eventra, HEREBEE ve Yemekvar'ı geliştiren YBS öğrencisi.">
 <meta property="og:title" content="Berke Utku">
 <meta property="og:description" content="Eventra, HEREBEE ve Yemekvar'ı geliştiriyorum.">
+<meta property="og:image" content="/img/eventra.jpg">
 <meta name="theme-color" content="#1C2731">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 40'%3E%3Crect width='32' height='40' rx='4' fill='%2326333E'/%3E%3Crect y='19.5' width='32' height='1' fill='%23141C23'/%3E%3Ctext x='16' y='31' text-anchor='middle' font-family='Arial' font-weight='700' font-size='28' fill='%23F4C430'%3EB%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{
-  --bg:#E6EAE7;
-  --ink:#14212B;
-  --muted:#53626C;
-  --line:#C4CCC8;
-  --board:#1C2731;
-  --flap:#2A3843;
-  --flap-dark:#222E38;
-  --amber:#F4C430;
-  --go:#4CC38A;
-  --soon:#F08A4B;
-  --cw:clamp(20px, calc((100vw - 88px) / 13), 58px);
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font:400 17px/1.6 "IBM Plex Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:4px}
-.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
-
-/* ---------- top bar ---------- */
-.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
-.mark{font:700 22px/1 "Barlow Condensed",sans-serif;letter-spacing:.02em;text-decoration:none}
-.top nav{display:flex;gap:22px}
-.top nav a{text-decoration:none;font-weight:500;font-size:15px;color:var(--muted)}
-.top nav a:hover{color:var(--ink)}
-
-/* ---------- hero board ---------- */
-.hero{padding:40px 0 72px}
-.board{
-  background:var(--board);border-radius:14px;padding:clamp(14px,3vw,30px);
-  box-shadow:inset 0 0 0 1px #2F3D49, 0 30px 60px -30px rgba(20,33,43,.55);
-  position:relative;cursor:pointer;user-select:none;width:fit-content;max-width:100%;
-}
-.board::before,.board::after{content:"";position:absolute;top:12px;width:7px;height:7px;border-radius:50%;background:#3A4955;box-shadow:0 calc(100% + 0px) 0 #3A4955}
-.board::before{left:12px}.board::after{right:12px}
-.board-meta{display:flex;justify-content:space-between;color:#8A99A4;font:500 13px/1 "Barlow Condensed",sans-serif;letter-spacing:.08em;margin-bottom:14px;padding:0 14px}
-.board-meta .live{color:var(--go)}
-.row{display:flex;gap:4px}
-.row + .row{margin-top:8px}
-.cell{
-  width:var(--cw);height:calc(var(--cw)*1.32);border-radius:4px;position:relative;overflow:hidden;
-  background:linear-gradient(var(--flap) 0 50%, var(--flap-dark) 50% 100%);
-  display:grid;place-items:center;
-  font:600 calc(var(--cw)*.92)/1 "Barlow Condensed",sans-serif;color:var(--amber);
-}
-.cell::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:#121A21}
-.cell.flip span{animation:flip .07s linear}
-.row.small .cell{color:#E9EEF1}
-@keyframes flip{0%{transform:scaleY(.2)}100%{transform:scaleY(1)}}
-.hint{font-size:13px;color:var(--muted);margin-top:12px}
-
-.intro{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;margin-top:48px;align-items:end}
-.intro h1{font:600 clamp(36px,5.4vw,60px)/1.02 "Barlow Condensed",sans-serif;letter-spacing:-.005em}
-.intro p{color:var(--muted);max-width:46ch}
-.intro .where{margin-top:14px;font-size:15px}
-
-/* ---------- departures (projects) ---------- */
-section{padding:72px 0;border-top:1px solid var(--line)}
-.sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:24px;margin-bottom:28px;flex-wrap:wrap}
-.sec-head h2{font:600 clamp(32px,4vw,44px)/1 "Barlow Condensed",sans-serif}
-.sec-head p{color:var(--muted);max-width:44ch}
-
-.departures{border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 0 0 1px var(--line)}
-.dep-head,.dep-btn{display:grid;grid-template-columns:200px 1fr 190px 28px;gap:20px;align-items:center;padding:0 24px}
-.dep-head{background:var(--board);color:#8A99A4;font:500 13px/1 "Barlow Condensed",sans-serif;letter-spacing:.08em;height:40px}
-.dep + .dep{border-top:1px solid #E3E7E4}
-.dep-btn{width:100%;background:none;border:0;text-align:left;font:inherit;color:inherit;cursor:pointer;min-height:92px;position:relative}
-.dep-btn::before{content:"";position:absolute;left:0;top:18px;bottom:18px;width:5px;border-radius:0 4px 4px 0;background:var(--c)}
-.dep-btn:hover{background:#F7F9F8}
-.dep-name{font:700 30px/1 "Barlow Condensed",sans-serif;letter-spacing:.01em}
-.dep-line{color:var(--muted);font-size:16px}
-.status{display:flex;gap:3px}
-.status .cell{--cw:20px;font-size:19px;color:var(--st)}
-.chev{width:22px;height:22px;transition:transform .25s ease;color:var(--muted)}
-.dep-btn[aria-expanded="true"] .chev{transform:rotate(180deg)}
-
-.dep-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}
-.dep-body > div{overflow:hidden}
-.dep.open .dep-body{grid-template-rows:1fr}
-.dep-inner{display:grid;grid-template-columns:200px 1fr;gap:20px;padding:4px 24px 30px}
-.slogan{font:600 20px/1.2 "Barlow Condensed",sans-serif;color:var(--c2)}
-.dep-inner p{max-width:62ch}
-.facts{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 20px;list-style:none}
-.facts li{font-size:14px;padding:5px 11px;border-radius:999px;background:#EEF1EF}
-.links{display:flex;flex-wrap:wrap;gap:10px}
-.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:15px;padding:10px 16px;border-radius:8px;background:var(--ink);color:#fff}
-.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
-.btn:hover{opacity:.88}
-.btn svg{width:17px;height:17px}
-
-/* ---------- gates (contact) ---------- */
-.gates{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.gate{
-  text-decoration:none;background:#fff;border-radius:12px;padding:22px;min-height:150px;
-  display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 0 0 1px var(--line);
-  transition:box-shadow .2s ease, transform .2s ease;
-}
-.gate:hover{box-shadow:0 0 0 2px var(--ink);transform:translateY(-2px)}
-.gate-top{display:flex;justify-content:space-between;align-items:center}
-.gate-no{font:700 15px/1 "Barlow Condensed",sans-serif;background:var(--amber);color:var(--ink);padding:5px 8px;border-radius:4px}
-.gate svg{width:24px;height:24px}
-.gate strong{display:block;font:600 26px/1.1 "Barlow Condensed",sans-serif;margin-top:20px}
-.gate small{display:block;color:var(--muted);font-size:14px;word-break:break-all}
-
-footer{padding:36px 0 48px;color:var(--muted);font-size:14px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
-
-@media (max-width:820px){
-  .intro{grid-template-columns:1fr;gap:18px}
-  .dep-head{display:none}
-  .dep-btn{grid-template-columns:1fr auto;grid-template-areas:"name chev" "line line" "status status";gap:10px;padding:22px 24px}
-  .dep-name{grid-area:name}.dep-line{grid-area:line}.status{grid-area:status}.chev{grid-area:chev}
-  .dep-inner{grid-template-columns:1fr;gap:8px}
-  .gates{grid-template-columns:1fr 1fr}
-  .top nav{display:none}
-}
-@media (max-width:420px){ .gates{grid-template-columns:1fr} .gate{min-height:0} }
-@media (prefers-reduced-motion:reduce){
-  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
-}
-</style>
+<link rel="stylesheet" href="/style.css">
 </head>
 <body>
+<div class="scrollbar" id="scrollbar"></div>
 
-<div class="wrap">
-  <header class="top">
+<header class="top" id="top">
+  <div class="wrap">
     <a class="mark" href="#">BERKE UTKU</a>
     <nav aria-label="Sayfa içi">
       <a href="#projeler">Projeler</a>
+      <a href="#is-birlikleri">İş birlikleri</a>
       <a href="#iletisim">İletişim</a>
     </nav>
-  </header>
+  </div>
+</header>
 
-  <!-- HERO: split-flap board -->
-  <div class="hero">
+<main>
+  <!-- HERO -->
+  <div class="wrap hero" id="hero">
     <div class="board" id="board" role="button" tabindex="0" aria-label="Panoyu yeniden çevir">
       <div class="board-meta"><span>TARSUS → DÜNYA</span><span class="live">● AKTİF</span></div>
       <div class="row" id="r1" aria-hidden="true"></div>
@@ -156,210 +40,132 @@ footer{padding:36px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
     <p class="hint">Panoya dokun, yeniden dönsün.</p>
 
     <div class="intro">
-      <h1>Fikirleri yola çıkarıp gerçek ürünlere dönüştürüyorum.</h1>
-      <div>
+      <h1><span class="ln"><span>Fikirleri yola çıkarıp</span></span><span class="ln"><span>gerçek ürünlere</span></span><span class="ln"><span>dönüştürüyorum.</span></span></h1>
+      <div class="intro-text">
         <p>Etkinlik dönüşü yolculuk paylaşımından ders devamsızlığına, catering eşleştirmesinden kampüs topluluklarına kadar, insanların gerçekten kullandığı web uygulamaları geliştiriyorum.</p>
         <p class="where">Yönetim Bilişim Sistemleri, Tarsus Üniversitesi</p>
       </div>
     </div>
+    <div class="scroll-cue"><i></i>Aşağı kaydır, yolculuk başlasın</div>
   </div>
 
-  <!-- PROJECTS as departures -->
-  <section id="projeler">
-    <div class="sec-head">
-      <h2>Kalkışlar</h2>
-      <p>Üzerinde çalıştığım ürünler. Ayrıntılar için bir satıra dokun.</p>
-    </div>
-
-    <div class="departures">
-      <div class="dep-head" aria-hidden="true"><span>PROJE</span><span>NE YAPAR</span><span>DURUM</span><span></span></div>
-
-      <div class="dep" style="--c:#6C4DFF;--c2:#6C4DFF">
-        <button class="dep-btn" aria-expanded="false" aria-controls="d1">
-          <span class="dep-name">Eventra</span>
-          <span class="dep-line">Aynı etkinliğe gidenleri ortak yolculukta buluşturur.</span>
-          <span class="status" data-status="YAYINDA" style="--st:var(--go)" aria-label="Durum: yayında"></span>
-          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-        </button>
-        <div class="dep-body" id="d1"><div>
-          <div class="dep-inner">
-            <div class="slogan">Your Event. Your Route.</div>
-            <div>
-              <p>Konser, maç ya da tiyatro çıkışı herkes aynı yöne gidiyor ama herkes ayrı araçta. Eventra, aynı etkinliğe katılanları sürücü ve yolcu olarak eşleştiriyor; buluşma noktası, rota özeti ve bildirimlerle yolculuğu baştan sona yönetiyor. biletimGO ve bilet.com ile partner API entegrasyonu üzerinde çalışıyorum.</p>
-              <ul class="facts">
-                <li>Next.js + TypeScript</li><li>Tailwind</li><li>PostgreSQL (Neon)</li><li>Drizzle ORM</li><li>PWA + web push</li><li>Vercel</li>
-              </ul>
-              <div class="links">
-                <a class="btn" href="https://eventra-one-azure.vercel.app" target="_blank" rel="noopener">Siteyi aç</a>
-                <a class="btn ghost" href="https://github.com/berkeutku/eventra" target="_blank" rel="noopener">GitHub'da gör</a>
-              </div>
-            </div>
-          </div>
-        </div></div>
-      </div>
-
-      <div class="dep" style="--c:#FFC943;--c2:#6D45D9">
-        <button class="dep-btn" aria-expanded="false" aria-controls="d2">
-          <span class="dep-name">HEREBEE</span>
-          <span class="dep-line">Ders saatinde sorar, devamsızlığını senin yerine sayar.</span>
-          <span class="status" data-status="YAYINDA" style="--st:var(--go)" aria-label="Durum: yayında"></span>
-          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-        </button>
-        <div class="dep-body" id="d2"><div>
-          <div class="dep-inner">
-            <div class="slogan">Show Up. Bee Awesome.</div>
-            <div>
-              <p>Üniversite öğrencileri ders programını yüklüyor, ders başlarken “Derse gittin mi?” bildirimi geliyor ve verilen cevap devamsızlığı otomatik tutuyor. Aynı üniversitedeki öğrencilerin yazıştığı Kampüs akışı ve sınav/ödev takvimi de içinde.</p>
-              <ul class="facts">
-                <li>Web + PWA</li><li>Supabase</li><li>Bildirimler</li><li>Kampüs akışı</li><li>Vercel</li>
-              </ul>
-              <div class="links">
-                <a class="btn" href="https://herebee.vercel.app" target="_blank" rel="noopener">Siteyi aç</a>
-                <a class="btn ghost" href="https://github.com/berkeutku/herebee" target="_blank" rel="noopener">GitHub'da gör</a>
-              </div>
-            </div>
-          </div>
-        </div></div>
-      </div>
-
-      <div class="dep" style="--c:#E4572E;--c2:#C2421F">
-        <button class="dep-btn" aria-expanded="false" aria-controls="d3">
-          <span class="dep-name">Yemekvar</span>
-          <span class="dep-line">Catering ihtiyacı olanlarla doğru firmayı eşleştirir.</span>
-          <span class="status" data-status="YAKINDA" style="--st:var(--soon)" aria-label="Durum: yakında"></span>
-          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-        </button>
-        <div class="dep-body" id="d3"><div>
-          <div class="dep-inner">
-            <div class="slogan">Masa kurulsun, gerisi bizde.</div>
-            <div>
-              <p>Düğün, toplantı ya da şirket etkinliği için catering arayanlarla hizmet veren firmaları bir araya getiren eşleştirme platformu. Şu an geliştirme aşamasında; yayına çıktığında burada olacak.</p>
-              <ul class="facts">
-                <li>Python</li><li>Django</li><li>Geliştiriliyor</li>
-              </ul>
-            </div>
-          </div>
-        </div></div>
+  <!-- PROJECTS -->
+  <section class="ride" id="projeler" aria-label="Projeler">
+    <div class="ride-head">
+      <div class="wrap">
+        <span class="ride-title">Kalkışlar</span>
+        <div class="mini-board" id="mini" aria-hidden="true"></div>
       </div>
     </div>
+
+    <div class="track" id="track">
+      <article class="panel" data-bg="#F1EEFF" data-fg="#14212B" data-board="EVENTRA" style="--accent:#6C4DFF;--chip:#E2DBFF">
+        <div class="wrap">
+          <div class="copy">
+            <h2 class="p-name">Eventra</h2>
+            <p class="p-slogan">Your Event. Your Route.</p>
+            <p class="p-desc">Konser, maç ya da tiyatro çıkışı herkes aynı yöne gidiyor ama herkes ayrı araçta. Eventra aynı etkinliğe katılanları sürücü ve yolcu olarak eşleştiriyor; buluşma noktası, rota özeti ve bildirimlerle yolculuğu baştan sona yönetiyor.</p>
+            <ul class="facts"><li>Next.js + TypeScript</li><li>Tailwind</li><li>PostgreSQL (Neon)</li><li>Drizzle ORM</li><li>PWA + web push</li></ul>
+            <div class="links">
+              <a class="btn" href="https://eventra-one-azure.vercel.app" target="_blank" rel="noopener">Eventra'yı aç</a>
+              <a class="btn ghost" href="https://github.com/berkeutku/eventra" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </div>
+          <div class="stage">
+            <span class="big-no" aria-hidden="true">01</span>
+            <span class="blob"></span>
+            <div class="phone"><div class="screen"><img src="/img/eventra.jpg" alt="Eventra ana sayfası telefonda" loading="lazy"></div></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="panel" data-bg="#4527B0" data-fg="#FFFFFF" data-board="HEREBEE" style="--fg:#fff;--accent:#FFC943;--on-accent:#211D2B;--chip:rgba(255,255,255,.14)">
+        <div class="wrap">
+          <div class="copy">
+            <h2 class="p-name">HEREBEE</h2>
+            <p class="p-slogan">Show Up. Bee Awesome.</p>
+            <p class="p-desc">Ders programını bir kez yüklüyorsun, ders saatinde tek soru geliyor: “Derse gittin mi?” Cevabın her dersin devamsızlığını ve kalan hakkını otomatik tutuyor. Aynı üniversitedeki öğrencilerin yazıştığı Kampüs akışı da içinde.</p>
+            <ul class="facts"><li>Web + PWA</li><li>Supabase</li><li>Bildirimler</li><li>Kampüs akışı</li></ul>
+            <div class="links">
+              <a class="btn" href="https://herebee.vercel.app" target="_blank" rel="noopener">HEREBEE'yi aç</a>
+              <a class="btn ghost" href="https://github.com/berkeutku/herebee" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </div>
+          <div class="stage">
+            <span class="big-no" aria-hidden="true">02</span>
+            <span class="blob"></span>
+            <div class="phone"><div class="screen"><img src="/img/herebee.jpg" alt="HEREBEE ana sayfası telefonda" loading="lazy"></div></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="panel" data-bg="#FFE6D6" data-fg="#2B1A12" data-board="YEMEKVAR" style="--fg:#2B1A12;--accent:#E4572E;--chip:#FFD2BA">
+        <div class="wrap">
+          <div class="copy">
+            <h2 class="p-name">Yemekvar</h2>
+            <p class="p-slogan">Masa kurulsun, gerisi bizde.</p>
+            <p class="p-desc">Düğün, toplantı ya da şirket etkinliği için catering arayanlarla hizmet veren firmaları bir araya getiren eşleştirme platformu. Şu an geliştirme aşamasında; yayına çıktığında burada olacak.</p>
+            <ul class="facts"><li>Python</li><li>Django</li><li>Geliştiriliyor</li></ul>
+          </div>
+          <div class="stage">
+            <span class="big-no" aria-hidden="true">03</span>
+            <span class="blob"></span>
+            <div class="phone"><div class="screen soon">
+              <div class="row" id="soon" aria-hidden="true"></div>
+              <p>Mutfakta hazırlanıyor</p>
+            </div></div>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="progress"><span id="prog"></span></div>
   </section>
 
-  <!-- CONTACT as gates -->
-  <section id="iletisim">
-    <div class="sec-head">
+  <!-- PARTNERS -->
+  <section class="partners" id="is-birlikleri">
+    <div class="wrap">
+      <h2>Yol arkadaşları</h2>
+      <p class="lead">Eventra'yı tek başına değil, Türkiye'nin bilet platformlarıyla birlikte büyütüyorum. Gerçek etkinlikler, partner API'leri üzerinden doğrudan Eventra'ya akıyor.</p>
+
+      <div class="net" id="net">
+        <svg class="wires" id="wires" aria-hidden="true"><path id="w1"/><path id="w2"/></svg>
+        <div class="ticket" style="--tc:#F05A0C">
+          <div class="main">
+            <img class="logo" src="/img/biletimgo.png" alt="biletimGO">
+            <h3>Partner API entegrasyonu</h3>
+            <p>biletimGO'daki konser, tiyatro, stand-up ve festival etkinlikleri Eventra'da listeleniyor; bilet linkleri doğrudan biletimGO'ya gidiyor.</p>
+          </div>
+          <div class="stub"><span>PARTNER</span></div>
+        </div>
+        <div class="hub" id="hub">Eventra<small>ortak yolculuk</small></div>
+        <div class="ticket" style="--tc:#E87722">
+          <div class="main">
+            <img class="logo" src="/img/biletcom.png" alt="bilet.com">
+            <h3>Etkinlik API iş birliği</h3>
+            <p>bilet.com'un etkinlik ve aktivite verisi API üzerinden Eventra'ya bağlanıyor.</p>
+          </div>
+          <div class="stub"><span>PARTNER</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="marquee" aria-hidden="true"><div id="mq"></div></div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="iletisim">
+    <div class="wrap">
       <h2>Kapılar</h2>
-      <p>İş birliği, staj ya da bir fikir için bana buradan ulaşabilirsin.</p>
+      <p class="lead">İş birliği, staj ya da bir fikir için bana buradan ulaşabilirsin.</p>
+      <div class="gates" id="gates"></div>
     </div>
-    <div class="gates" id="gates"></div>
   </section>
+</main>
 
-  <footer>
-    <span>© <span id="yr">2026</span> Berke Utku</span>
-    <span>Tarsus’tan yayında.</span>
-  </footer>
-</div>
+<footer><div class="wrap"><span>© <span id="yr">2026</span> Berke Utku</span><span>Tarsus’tan yayında.</span></div></footer>
 
-<script>
-/* ======= BURAYI DÜZENLE: iletişim bilgilerin ======= */
-const CONTACT = {
-  email:     "bberkeutku@gmail.com",                                 // e-posta adresin
-  linkedin:  "https://www.linkedin.com/in/berke-utku-b0b607335",
-  github:    "https://github.com/berkeutku",
-  instagram: "https://www.instagram.com/berkeyorgo"               // instagram profilin
-};
-/* ==================================================== */
-
-const ICONS = {
-  mail:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>',
-  in:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zm7 0h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.6 4.77 6v5.46h-4v-4.84c0-1.16-.02-2.64-1.6-2.64-1.62 0-1.86 1.26-1.86 2.56v4.92h-4z"/></svg>',
-  gh:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>',
-  ig:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>'
-};
-const handle = u => u.replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,'');
-const gates = [
-  {no:"A1", icon:ICONS.mail, title:"E-posta",   href:"mailto:"+CONTACT.email, label:CONTACT.email},
-  {no:"A2", icon:ICONS.in,   title:"LinkedIn",  href:CONTACT.linkedin,  label:handle(CONTACT.linkedin)},
-  {no:"B1", icon:ICONS.gh,   title:"GitHub",    href:CONTACT.github,    label:handle(CONTACT.github)},
-  {no:"B2", icon:ICONS.ig,   title:"Instagram", href:CONTACT.instagram, label:handle(CONTACT.instagram)}
-];
-document.getElementById('gates').innerHTML = gates.map(g => `
-  <a class="gate" href="${g.href}" ${g.href.startsWith('mailto')?'':'target="_blank" rel="noopener"'}>
-    <span class="gate-top"><span class="gate-no">KAPI ${g.no}</span>${g.icon}</span>
-    <span><strong>${g.title}</strong><small>${g.label}</small></span>
-  </a>`).join('');
-document.getElementById('yr').textContent = new Date().getFullYear();
-
-/* ======= split-flap ======= */
-const ALPHA = " ABCÇDEFGĞHIİJKLMNOÖPRSŞTUÜVYZ0123456789→.-";
-const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const WIDTH = 13;
-
-function makeCells(el, n){
-  el.innerHTML = '';
-  for(let i=0;i<n;i++){ const c=document.createElement('span'); c.className='cell'; c.innerHTML='<span> </span>'; el.appendChild(c); }
-  return [...el.children];
-}
-function pad(t,n){ t=t.toLocaleUpperCase('tr'); const l=Math.max(0,Math.floor((n-t.length)/2)); return (' '.repeat(l)+t).padEnd(n,' ').slice(0,n); }
-
-function flipTo(cells, text, stagger=45){
-  return Promise.all(cells.map((cell,i)=>new Promise(res=>{
-    const target = text[i] || ' ';
-    const span = cell.firstChild;
-    if(reduce){ span.textContent=target; return res(); }
-    let idx = ALPHA.indexOf(span.textContent); if(idx<0) idx=0;
-    const end = ALPHA.indexOf(target);
-    // walk a few random-ish steps then land on target
-    let steps = 4 + Math.floor(Math.random()*6);
-    setTimeout(function tick(){
-      if(steps-- > 0){
-        idx = (idx + 1 + Math.floor(Math.random()*3)) % ALPHA.length;
-        span.textContent = ALPHA[idx];
-      } else { span.textContent = end<0 ? target : ALPHA[end]; }
-      cell.classList.remove('flip'); void cell.offsetWidth; cell.classList.add('flip');
-      if(steps >= 0) setTimeout(tick, 55); else res();
-    }, i*stagger);
-  })));
-}
-
-const r1 = makeCells(document.getElementById('r1'), WIDTH);
-const r2 = makeCells(document.getElementById('r2'), WIDTH);
-const ROLES = ["KURUCU","GELİŞTİRİCİ","YBS ÖĞRENCİSİ","→ EVENTRA","→ HEREBEE","→ YEMEKVAR"];
-let roleIdx = 0, busy = false, timer;
-
-async function cycle(){
-  if(busy) return; busy = true;
-  await flipTo(r2, pad(ROLES[roleIdx], WIDTH), 30);
-  roleIdx = (roleIdx+1) % ROLES.length; busy = false;
-}
-async function start(){
-  await flipTo(r1, pad("BERKE UTKU", WIDTH));
-  await cycle();
-  clearInterval(timer);
-  if(!reduce) timer = setInterval(cycle, 3200);
-}
-start();
-const board = document.getElementById('board');
-const replay = async ()=>{ if(busy) return; busy=true; await flipTo(r1, pad("BERKE UTKU", WIDTH)); busy=false; cycle(); };
-board.addEventListener('click', replay);
-board.addEventListener('keydown', e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); replay(); } });
-
-/* ======= departures: status flaps + expand ======= */
-document.querySelectorAll('.status').forEach(s=>{
-  const cells = makeCells(s, s.dataset.status.length);
-  s._cells = cells;
-});
-const io = new IntersectionObserver(entries=>{
-  entries.forEach(e=>{ if(e.isIntersecting){ const s=e.target; flipTo(s._cells, s.dataset.status, 40); io.unobserve(s); } });
-},{threshold:.6});
-document.querySelectorAll('.status').forEach(s=>io.observe(s));
-
-document.querySelectorAll('.dep-btn').forEach(b=>{
-  b.addEventListener('click',()=>{
-    const open = b.getAttribute('aria-expanded')==='true';
-    b.setAttribute('aria-expanded', String(!open));
-    b.closest('.dep').classList.toggle('open', !open);
-  });
-});
-</script>
+<script src="/js/gsap.min.js"></script>
+<script src="/js/ScrollTrigger.min.js"></script>
+<script src="/js/lenis.min.js"></script>
+<script src="/app.js"></script>
 </body>
 </html>

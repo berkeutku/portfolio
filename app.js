@@ -7,6 +7,10 @@ const CONTACT = {
 };
 /* ======================================================== */
 
+// safety net: never leave visitors stuck behind the intro screen
+setTimeout(() => { const l = document.getElementById('loader'); if (l) l.remove(); document.body.classList.remove('loading'); }, 7000);
+if (!window.gsap || !window.ScrollTrigger) { document.getElementById('loader')?.remove(); document.body.classList.remove('loading'); }
+
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
 const $ = (s, r = document) => r.querySelector(s);
@@ -196,7 +200,8 @@ if (fine) {
   const cur = $('#cursor'), label = $('#cursorLabel');
   const xTo = gsap.quickTo(cur, 'x', { duration: .5, ease: 'expo.out' });
   const yTo = gsap.quickTo(cur, 'y', { duration: .5, ease: 'expo.out' });
-  addEventListener('pointermove', e => { xTo(e.clientX); yTo(e.clientY); });
+  addEventListener('pointermove', e => { xTo(e.clientX); yTo(e.clientY); cur.classList.add('on'); });
+  document.documentElement.addEventListener('pointerleave', () => cur.classList.remove('on'));
   $$('[data-cursor]').forEach(el => {
     el.addEventListener('pointerenter', () => { label.textContent = el.dataset.cursor; cur.classList.add('show'); });
     el.addEventListener('pointerleave', () => cur.classList.remove('show'));

@@ -3,10 +3,10 @@
    black / charcoal / white · one muted orange · Instrument Serif + Inter
    ========================================================= */
 :root{
-  --black:#09090A; --char:#121214; --char-2:#1A1A1D; --line:rgba(242,240,236,.12);
-  --white:#F2F0EC; --grey:#8E8C88; --grey-2:#5C5B58; --accent:#E0703A;
-  --serif:"Instrument Serif",Georgia,serif;
-  --sans:"Inter",system-ui,sans-serif;
+  --black:#04060C; --char:#0A1328; --char-2:#0F1C3A; --line:rgba(200,215,255,.13);
+  --white:#ECF0F8; --grey:#8A95AD; --grey-2:#4C5672; --accent:#7FA2FF;
+  --serif:"Archivo",system-ui,sans-serif;
+  --sans:"Archivo",system-ui,sans-serif;
   --gut:clamp(20px,3.4vw,56px);
   --ease:cubic-bezier(.76,0,.24,1);
 }
@@ -55,9 +55,9 @@ img{display:block;max-width:100%;height:auto}
 .hero-media{position:absolute;right:0;top:0;bottom:0;width:58vw;overflow:hidden}
 .hero-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;filter:contrast(1.05);will-change:transform}
 .hero-media::after{content:"";position:absolute;inset:0;background:
-  linear-gradient(90deg,var(--black) 0%,rgba(9,9,10,.82) 22%,rgba(9,9,10,.1) 60%,rgba(9,9,10,.55) 100%),
-  linear-gradient(0deg,var(--black) 0%,transparent 35%,transparent 80%,rgba(9,9,10,.7) 100%)}
-.light{position:absolute;inset:0;pointer-events:none;background:radial-gradient(40vw 60vh at var(--lx,70%) var(--ly,40%),rgba(255,236,215,.10),transparent 70%);mix-blend-mode:screen}
+  linear-gradient(90deg,var(--black) 0%,rgba(4,6,12,.82) 22%,rgba(4,6,12,.1) 60%,rgba(4,6,12,.55) 100%),
+  linear-gradient(0deg,var(--black) 0%,transparent 35%,transparent 80%,rgba(4,6,12,.7) 100%)}
+.light{position:absolute;inset:0;pointer-events:none;background:radial-gradient(40vw 60vh at var(--lx,70%) var(--ly,40%),rgba(150,180,255,.12),transparent 70%);mix-blend-mode:screen}
 .credits{position:absolute;left:var(--gut);top:22vh;display:flex;flex-direction:column;gap:12px;z-index:3}
 .credits .cap{overflow:hidden}
 .credits .cap span{display:inline-block}
@@ -101,10 +101,10 @@ img{display:block;max-width:100%;height:auto}
 .work-intro .cap.r{left:auto;right:var(--gut)}
 
 .chapter{position:relative;height:100svh;min-height:640px;overflow:hidden;background:var(--black)}
-.ch-num{position:absolute;top:13vh;font:400 clamp(160px,24vw,420px)/.8 var(--serif);color:transparent;-webkit-text-stroke:1px rgba(242,240,236,.16);letter-spacing:-.04em;z-index:1;pointer-events:none}
+.ch-num{position:absolute;top:13vh;font:400 clamp(160px,24vw,420px)/.8 var(--serif);color:transparent;-webkit-text-stroke:1px rgba(200,215,255,.16);letter-spacing:-.04em;z-index:1;pointer-events:none}
 .ch-screen{position:absolute;top:14vh;bottom:22vh;overflow:hidden;z-index:2;background:var(--char)}
 .ch-screen img{width:100%;height:100%;object-fit:cover;object-position:top left;will-change:transform}
-.ch-screen::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(9,9,10,.55),transparent 40%);pointer-events:none}
+.ch-screen::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(4,6,12,.55),transparent 40%);pointer-events:none}
 .ch-title{position:absolute;bottom:7vh;z-index:4;font:400 clamp(90px,14.5vw,270px)/.8 var(--serif);letter-spacing:-.035em;white-space:nowrap}
 .ch-title .ln{display:block;overflow:hidden;padding:.03em 0 .08em}
 .ch-title .ch{display:inline-block}
@@ -135,7 +135,7 @@ img{display:block;max-width:100%;height:auto}
 
 /* Yemekvar — no screen: typography and a slow sweep of light */
 .c-yemekvar .ch-num{right:var(--gut)}
-.c-yemekvar .sweep{position:absolute;inset:0;z-index:1;background:linear-gradient(100deg,transparent 30%,rgba(224,112,58,.10) 50%,transparent 70%);background-size:250% 100%;animation:sweep 9s linear infinite}
+.c-yemekvar .sweep{position:absolute;inset:0;z-index:1;background:linear-gradient(100deg,transparent 30%,rgba(127,162,255,.10) 50%,transparent 70%);background-size:250% 100%;animation:sweep 9s linear infinite}
 @keyframes sweep{0%{background-position:120% 0}100%{background-position:-120% 0}}
 .c-yemekvar .ch-title{left:calc(var(--gut) - .05em);top:12vh;bottom:auto}
 .c-yemekvar .ch-meta{left:var(--gut);bottom:9vh}
@@ -162,7 +162,7 @@ img{display:block;max-width:100%;height:auto}
 /* ---------- final scene ---------- */
 .finale{position:relative;min-height:100svh;padding:22vh var(--gut) 0;overflow:hidden;background:var(--black);display:flex;flex-direction:column}
 .finale .beam{position:absolute;inset:-20% -10%;z-index:0;pointer-events:none;
-  background:conic-gradient(from 200deg at 50% 110%,transparent 0deg,rgba(242,240,236,.06) 18deg,transparent 36deg,transparent 330deg,rgba(224,112,58,.06) 345deg,transparent 360deg);animation:beam 18s ease-in-out infinite alternate}
+  background:conic-gradient(from 200deg at 50% 110%,transparent 0deg,rgba(200,215,255,.06) 18deg,transparent 36deg,transparent 330deg,rgba(80,120,255,.10) 345deg,transparent 360deg);animation:beam 18s ease-in-out infinite alternate}
 @keyframes beam{0%{transform:rotate(-6deg)}100%{transform:rotate(6deg)}}
 .finale > *{position:relative;z-index:1}
 .finale .lead{font:400 clamp(26px,2.6vw,42px)/1.2 var(--serif);max-width:18em;color:var(--grey)}
@@ -178,7 +178,7 @@ img{display:block;max-width:100%;height:auto}
 .socials a:hover strong{color:var(--accent)}
 .socials span{font:500 11.5px/1 var(--sans);letter-spacing:.12em;color:var(--grey)}
 .end{margin-top:auto;padding:12vh 0 28px;display:flex;justify-content:space-between;align-items:flex-end;gap:20px;border-bottom:0}
-.end .fin{font:400 clamp(70px,10vw,190px)/.8 var(--serif);font-style:italic;color:var(--char-2);-webkit-text-stroke:1px rgba(242,240,236,.18)}
+.end .fin{font:400 clamp(70px,10vw,190px)/.8 var(--serif);font-style:italic;color:var(--char-2);-webkit-text-stroke:1px rgba(200,215,255,.2)}
 .end .meta{display:flex;gap:28px;align-items:center}
 
 /* ---------- cursor (fine pointers only) ---------- */
@@ -205,7 +205,7 @@ img{display:block;max-width:100%;height:auto}
   .top nav{gap:20px}
   .hero{min-height:0}
   .hero-media{width:100%;height:68svh;top:0;bottom:auto}
-  .hero-media::after{background:linear-gradient(0deg,var(--black) 4%,rgba(9,9,10,.4) 45%,rgba(9,9,10,.55) 100%)}
+  .hero-media::after{background:linear-gradient(0deg,var(--black) 4%,rgba(4,6,12,.4) 45%,rgba(4,6,12,.55) 100%)}
   .credits{top:auto;bottom:calc(9vh + 54vw);gap:8px}
   .title{font-size:25vw;bottom:13vh}
   .title .ln + .ln{padding-left:.6em}
@@ -245,4 +245,60 @@ img{display:block;max-width:100%;height:auto}
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
   .kinetic .word{opacity:1;filter:none}
+}
+
+/* =========================================================
+   Black + navy, Archivo type system
+   ========================================================= */
+body{font-size:16px;letter-spacing:-.003em}
+.title,.ch-title,.work-intro h2,.ch-num,.mail,.end .fin,.stack-row span,.c-yemekvar .stamp,.mark,.loader .count{font-stretch:125%;font-style:normal!important}
+.mark{font:800 16px/1 var(--serif);font-stretch:125%;letter-spacing:-.01em}
+.loader .count{font-weight:800;letter-spacing:-.04em}
+
+.hero-media img{filter:grayscale(1) contrast(1.12) brightness(.95)}
+.hero-media::before{content:"";position:absolute;inset:0;z-index:1;background:#1B3B91;mix-blend-mode:color;opacity:.6;pointer-events:none}
+.hero-media::after{z-index:2}
+.title{font-weight:800;font-size:clamp(72px,12vw,232px);line-height:.86;letter-spacing:-.045em}
+.title .ln + .ln{padding-left:.9em}
+.title .ln:last-child .ch{color:transparent;-webkit-text-stroke:1.5px var(--white)}
+
+.about{background:linear-gradient(180deg,var(--black) 0%,var(--black) 55%,var(--char) 100%)}
+.kinetic{font-weight:500;font-size:clamp(30px,3.9vw,66px);line-height:1.1;letter-spacing:-.025em;max-width:20em}
+.kinetic b{font-style:normal;font-weight:600}
+.stack-row span{font-weight:700;font-size:clamp(24px,2.7vw,44px);letter-spacing:-.02em}
+
+.work-intro{background:var(--char)}
+.work-intro h2{font-weight:800;font-size:clamp(64px,11vw,210px);letter-spacing:-.045em}
+.work-intro h2 em{font-style:normal;color:transparent;-webkit-text-stroke:1.5px var(--accent)}
+
+.ch-num{font-weight:800;letter-spacing:-.05em}
+.ch-title{font-weight:800;font-size:clamp(64px,10.5vw,200px);letter-spacing:-.05em}
+.ch-meta .slogan{font:600 22px/1.2 var(--sans);font-style:normal;letter-spacing:-.01em}
+.c-eventra{background:var(--black)}
+.c-herebee{background:var(--char)}
+.c-yemekvar{background:linear-gradient(180deg,var(--black),#060B1A)}
+.c-yemekvar .steps li{font:500 clamp(18px,1.7vw,26px)/1.3 var(--sans);letter-spacing:-.01em}
+.c-yemekvar .stamp{font-weight:800;font-size:clamp(30px,3.2vw,52px);letter-spacing:-.03em}
+
+.partners{background:var(--char)}
+.partners .lead,.finale .lead{font-weight:500;letter-spacing:-.02em}
+.partners .lead{font-size:clamp(26px,2.9vw,48px)}
+.credit h3{font:600 24px/1.2 var(--sans);letter-spacing:-.01em}
+.credit .logo{display:inline-block;background:#ECF0F8;padding:12px 16px}
+.credit .logo .inv{filter:none}
+
+.finale{background:radial-gradient(120% 80% at 50% 120%,#0D1F4D 0%,var(--black) 60%)}
+.mail{font-weight:800;font-size:clamp(36px,7.2vw,140px);letter-spacing:-.045em}
+.mail .at{font-style:normal}
+.socials strong{font:700 24px/1 var(--sans);letter-spacing:-.01em}
+.end .fin{font-weight:800;color:transparent}
+
+@media (max-width:900px){
+  .title{font-size:19vw}
+  .title .ln + .ln{padding-left:.5em}
+  .kinetic{font-size:8.2vw}
+  .work-intro h2{font-size:17vw}
+  .ch-title{font-size:14.5vw}
+  .ch-num{font-size:40vw}
+  .mail{font-size:8.6vw}
 }

@@ -101,6 +101,17 @@ if (!reduce) {
   gsap.fromTo(row, { x: () => innerWidth * .2 }, { x: () => -(row.scrollWidth - innerWidth * .8), ease: 'none',
     scrollTrigger: { trigger: '.stack', start: 'top bottom', end: 'bottom top', scrub: true, invalidateOnRefresh: true } });
 
+  const row2 = $('#stackRow2');
+  gsap.fromTo(row2, { x: () => -(row2.scrollWidth - innerWidth * .8) }, { x: () => innerWidth * .2, ease: 'none',
+    scrollTrigger: { trigger: '.stack-2', start: 'top bottom', end: 'bottom top', scrub: true, invalidateOnRefresh: true } });
+
+  /* ---------- journey ---------- */
+  gsap.to('#jline', { scaleY: 1, ease: 'none', scrollTrigger: { trigger: '.stops', start: 'top 70%', end: 'bottom 70%', scrub: true } });
+  $$('.stop').forEach(s => {
+    gsap.from($('h3', s), { yPercent: 60, opacity: 0, duration: 1.3, ease: 'expo.out', scrollTrigger: { trigger: s, start: 'top 80%' } });
+    gsap.from([$('.when', s), $('.where', s), ...$$('li', s)], { y: 24, opacity: 0, duration: 1, ease: 'expo.out', stagger: .06, scrollTrigger: { trigger: s, start: 'top 78%' } });
+  });
+
   /* ---------- 4. work intro ---------- */
   gsap.from('.work-intro h2 .ln span', { yPercent: 110, duration: 1.5, ease: 'expo.out', stagger: .12, scrollTrigger: { trigger: '.work-intro', start: 'top 70%' } });
 }

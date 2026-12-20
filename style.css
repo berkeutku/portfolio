@@ -339,3 +339,50 @@ body{font-size:16px;letter-spacing:-.003em}
   .c-yemekvar .ch-screen{left:auto;right:auto}
   .offline{top:10px;right:10px;padding:7px 10px;font-size:10px}
 }
+
+/* =========================================================
+   Round 4: CV content
+   ========================================================= */
+.stack-2{margin-top:7vh}
+.stack-2 .stack-row span{font-size:clamp(18px,1.9vw,30px);font-weight:600;color:var(--grey-2)}
+.stack-2 .stack-row{padding:20px 0}
+
+.ch-meta{gap:14px;top:14vh!important}
+.c-yemekvar .ch-meta{top:17vh!important}
+.ch-meta .role{color:var(--grey);letter-spacing:.1em;margin-top:-6px}
+.ch-meta .desc{font-size:14.5px;line-height:1.65}
+.ch-meta .hl{list-style:none;display:flex;flex-direction:column;gap:7px}
+.ch-meta .hl li{position:relative;padding-left:18px;font-size:13.5px;line-height:1.5;color:var(--white)}
+.ch-meta .hl li::before{content:"";position:absolute;left:0;top:.62em;width:9px;height:1px;background:var(--accent)}
+.ch-meta .tags{padding-top:12px}
+
+/* journey */
+.journey{position:relative;padding:22vh var(--gut) 16vh;background:var(--black)}
+.journey .scene-label{margin-bottom:10vh}
+.stops{margin-left:16vw;border-top:1px solid var(--line)}
+.stop{display:grid;grid-template-columns:minmax(180px,22%) 1fr;gap:4vw;padding:6vh 0;border-bottom:1px solid var(--line)}
+.stop .when{font:500 12px/1.7 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--grey);padding-top:.9em}
+.stop h3{font:800 clamp(34px,4.4vw,76px)/.95 var(--serif);font-stretch:125%;letter-spacing:-.04em}
+.stop .where{margin:14px 0 20px;color:var(--accent);font:500 13px/1.4 var(--sans);letter-spacing:.08em;text-transform:uppercase}
+.stop ul{list-style:none;max-width:60ch;display:flex;flex-direction:column;gap:9px}
+.stop li{position:relative;padding-left:20px;color:var(--grey);font-size:15.5px}
+.stop li::before{content:"";position:absolute;left:0;top:.8em;width:10px;height:1px;background:var(--grey-2)}
+.stop ul.courses{flex-direction:row;flex-wrap:wrap;gap:8px 26px}
+.stop ul.courses li{padding-left:0;color:var(--white);font-size:14px}
+.stop ul.courses li::before{display:none}
+.track-line-v{position:absolute;left:calc(var(--gut) + 16vw - 40px);top:calc(22vh + 10vh + 40px);bottom:16vh;width:1px;background:var(--line)}
+.track-line-v i{position:absolute;inset:0;background:var(--accent);transform-origin:top;transform:scaleY(0)}
+
+@media (max-width:1100px) and (min-width:901px){
+  .ch-meta .hl{display:none}
+}
+@media (max-width:900px){
+  .ch-meta{top:auto!important}
+  .stack-2{margin-top:5vh}
+  .journey{padding:14vh var(--gut) 10vh}
+  .stops{margin-left:0}
+  .stop{grid-template-columns:1fr;gap:12px;padding:5vh 0}
+  .stop .when{padding-top:0}
+  .stop h3{font-size:10vw}
+  .track-line-v{display:none}
+}

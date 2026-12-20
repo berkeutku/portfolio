@@ -302,3 +302,40 @@ body{font-size:16px;letter-spacing:-.003em}
   .ch-num{font-size:40vw}
   .mail{font-size:8.6vw}
 }
+
+/* =========================================================
+   Round 3: minimal portrait, Yemekvar screen, mono logos
+   ========================================================= */
+.hero{background:radial-gradient(60vw 70vh at 78% 38%,rgba(27,59,145,.30),transparent 70%),var(--black)}
+.hero-media{position:absolute;left:auto;right:calc(var(--gut) + 7vw);top:24vh;bottom:auto;width:clamp(150px,12.5vw,215px);height:auto;aspect-ratio:4/5;overflow:hidden;margin:0;outline:1px solid var(--line);outline-offset:14px;z-index:3}
+.hero-media img{position:absolute;inset:0;width:100%;height:100%;object-position:50% 35%}
+.hero-media::after{content:none}
+.hero-media::before{opacity:.5}
+.credits{top:auto;bottom:calc(17vh + clamp(72px,12vw,232px)*1.85 + 26px)}
+
+.work-intro h2{font-size:clamp(70px,14vw,270px)}
+
+.c-yemekvar{background:var(--black)}
+.c-yemekvar .ch-num{right:var(--gut);left:auto}
+.c-yemekvar .ch-screen{left:36vw;right:var(--gut)}
+.c-yemekvar .ch-screen img{filter:saturate(.75)}
+.c-yemekvar .ch-meta{left:var(--gut);top:17vh;bottom:auto}
+.c-yemekvar .ch-title{left:calc(var(--gut) - .05em);top:auto;bottom:7vh}
+.offline{position:absolute;top:18px;right:18px;z-index:3;display:flex;align-items:center;gap:10px;padding:9px 14px;background:rgba(4,6,12,.82);border:1px solid var(--line);font:500 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--white)}
+.offline::before{content:"";width:7px;height:7px;border-radius:50%;border:1.5px solid var(--grey)}
+
+.credit .logo{position:relative;display:inline-block;background:none;padding:0}
+.credit .logo img{height:30px;width:auto;transition:opacity .5s var(--ease)}
+.credit:nth-child(2) .logo img{height:38px}
+.credit .logo .mono{opacity:.7}
+.credit .logo .color{position:absolute;left:0;top:0;opacity:0}
+.credit:hover .logo .mono{opacity:1}
+.credit:hover .logo:has(.color) .mono{opacity:0}
+.credit:hover .logo .color{opacity:1}
+
+@media (max-width:900px){
+  .hero-media{right:var(--gut);top:15vh;width:34vw;outline-offset:9px}
+  .credits{bottom:calc(13vh + 19vw*1.85 + 20px)}
+  .c-yemekvar .ch-screen{left:auto;right:auto}
+  .offline{top:10px;right:10px;padding:7px 10px;font-size:10px}
+}

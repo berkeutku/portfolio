@@ -29,6 +29,26 @@ const now = $('#now');
 const tick = () => now.textContent = 'Türkiye, ' + new Intl.DateTimeFormat('tr-TR', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Istanbul' }).format(new Date());
 tick(); setInterval(tick, 30000);
 
+/* ---------- language (TR default, EN option) ---------- */
+const urlLang = new URLSearchParams(location.search).get('lang');
+let lang = urlLang || (() => { try { return localStorage.getItem('lang'); } catch (e) { return null; } })() || 'tr';
+if (lang !== 'en') lang = 'tr';
+if (lang === 'en') {
+  document.documentElement.lang = 'en';
+  $$('[data-en]').forEach(el => { el.innerHTML = el.dataset.en; });
+  $$('[data-cursor-en]').forEach(el => { el.dataset.cursor = el.dataset.cursorEn; });
+  document.querySelector('meta[name=description]').content = "Berke Utku: I build products for everyday moments. Eventra, HEREBEE and Yemekvar.";
+}
+const langBtn = $('#langBtn');
+langBtn.textContent = lang === 'en' ? 'TR' : 'EN';
+langBtn.setAttribute('aria-label', lang === 'en' ? 'Türkçeye geç' : 'Switch to English');
+langBtn.addEventListener('click', () => {
+  const next = lang === 'en' ? 'tr' : 'en';
+  try { localStorage.setItem('lang', next); } catch (e) {}
+  const u = new URL(location.href); u.searchParams.set('lang', next); u.hash = '';
+  location.href = u.toString();
+});
+
 /* ---------- text splitting ---------- */
 $$('.title .ln, .ch-title .ln').forEach(l => { l.innerHTML = [...l.textContent].map(c => `<span class="ch">${c === ' ' ? '&nbsp;' : c}</span>`).join(''); });
 const kin = $('.kinetic');

@@ -2,8 +2,7 @@
 const CONTACT = {
   email:     "bberkeutku@gmail.com",
   linkedin:  "https://www.linkedin.com/in/berke-utku-b0b607335",
-  github:    "https://github.com/berkeutku",
-  instagram: "https://www.instagram.com/berkeyorgo"
+  github:    "https://github.com/berkeutku"
 };
 /* ======================================================== */
 
@@ -25,8 +24,7 @@ mail.innerHTML = `<span class="ln"><span>${user}<span class="at">@</span></span>
 const handle = u => u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
 $('#socials').innerHTML = [
   ['LinkedIn', CONTACT.linkedin, handle(CONTACT.linkedin).replace('linkedin.com/in/', '')],
-  ['GitHub', CONTACT.github, handle(CONTACT.github).replace('github.com/', '')],
-  ['Instagram', CONTACT.instagram, '@' + handle(CONTACT.instagram).split('/').pop()]
+  ['GitHub', CONTACT.github, handle(CONTACT.github).replace('github.com/', '')]
 ].map(([t, h, l]) => `<a href="${h}" target="_blank" rel="noopener"><strong>${t}</strong><span>${l}</span></a>`).join('');
 $('#yr').textContent = new Date().getFullYear();
 const now = $('#now');
